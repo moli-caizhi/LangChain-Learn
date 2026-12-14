@@ -1,10 +1,46 @@
-.venv/
-__pycache__/
-*.pyc
+# ================= 操作系统 / 编辑器 =================
+.DS_Store
+Thumbs.db
 .idea/
-.env
+.vscode/
+*.swp
+*.swo
 
-# SQLite 数据库文件
+# ================= Python 环境与缓存 =================
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+build/
+dist/
+
+# ================= 环境变量 / 密钥 =================
+.env
+.env.*
+!.env.example
+
+# ================= SQLite 数据库 =================
 *.db
 *.db-shm
 *.db-wal
+*.db-journal
+*.sqlite3
+
+# ================= LangGraph 运行缓存 =================
+.langgraph_api/
+
+# ================= 前端 / Next 构建产物 =================
+node_modules/
+.next/
+out/
+app/static/
+
+# ================= 日志 =================
+*.log
+logs/
